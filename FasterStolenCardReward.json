@@ -1,0 +1,11 @@
+{
+  "id": "FasterStolenCardReward",
+  "name": "FasterStolenCardReward",
+  "author": "Shlowpoke",
+  "description": "Makes the Thieving Hopper's card return animation play immediately instead of after a 2 second delay.",
+  "version": "v1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

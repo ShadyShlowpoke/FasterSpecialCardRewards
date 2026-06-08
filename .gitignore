@@ -1,0 +1,16 @@
+.godot/
+bin/
+/android/
+.git/
+.idea/
+.vs/
+publish/
+Properties/
+packages/
+.editorconfig
+*.user
+*.import
+*.uid
+Directory.Build.props
+TODO.md
+DETAILED_README.md
