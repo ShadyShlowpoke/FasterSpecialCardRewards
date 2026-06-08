@@ -43,7 +43,7 @@ Opening `project.godot` in the Godot editor is fine for scene editing, but build
 1. Build the solution (`dotnet build`)
 2. Launch Slay the Spire 2
 3. Enable FasterStolenCardReward mod in settings (running any active mods creates a separate save file)
-4. Visit a shop and hover over items — the merchant's hand should return to idle quickly after unhovering
+4. Fight the Thieving Hopper (use console command to do it quickly), win and click the stolen card reward. It should immediately animate back into the deck instead of waiting on screen for 2 seconds.
 
 ## Viewing Logs
 
