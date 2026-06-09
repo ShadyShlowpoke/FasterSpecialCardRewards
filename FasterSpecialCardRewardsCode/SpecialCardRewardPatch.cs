@@ -5,7 +5,7 @@ using System.Reflection.Emit;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Rewards;
 
-namespace FasterSpecialCardReward.FasterSpecialCardRewardCode;
+namespace FasterSpecialCardRewards.FasterSpecialCardRewardsCode;
 
 public class SpecialCardRewardPatch
 {

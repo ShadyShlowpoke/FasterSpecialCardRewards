@@ -40,15 +40,15 @@
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*" />
         <!-- Generates a .pck file when building if only using simple assets. May not work on all setups. Uncomment to test. -->
         <!-- <PackageReference Include="BSchneppe.StS2.PckPacker" Version="0.1.1" PrivateAssets="All" /> -->
-        <AdditionalFiles Include="FasterSpecialCardReward/localization/**/*.json"/> <!-- Used by analyzer -->
+        <AdditionalFiles Include="FasterSpecialCardRewards/localization/**/*.json"/> <!-- Used by analyzer -->
     </ItemGroup>
 
     <ItemGroup>
-        <Compile Remove="FasterSpecialCardReward/**" />
+        <Compile Remove="FasterSpecialCardRewards/**" />
         <Compile Remove="materials/**" />
         <Compile Remove="shaders/**" />
         <Compile Remove="images/**" />
-        <EmbeddedResource Remove="FasterSpecialCardReward/**" />
+        <EmbeddedResource Remove="FasterSpecialCardRewards/**" />
         <EmbeddedResource Remove="materials/**" />
         <EmbeddedResource Remove="shaders/**" />
         <EmbeddedResource Remove="images/**" />
@@ -57,9 +57,9 @@
     <ItemGroup>
         <None Condition="Exists('Directory.Build.props')" Include="Directory.Build.props"/>
         <None Include=".gitignore" />
-        <None Include="FasterSpecialCardReward.json" />
+        <None Include="FasterSpecialCardRewards.json" />
         <None Include="project.godot"/>
-        <None Include="FasterSpecialCardReward/**" />
+        <None Include="FasterSpecialCardRewards/**" />
     </ItemGroup>
     
     <Target Name="CheckDependencyPaths" >
@@ -86,7 +86,7 @@
     </Target>
     
     <ItemGroup>
-        <GodotResourceFiles Include="CharMod/**"/>
+        <GodotResourceFiles Include="FasterSpecialCardRewards/**"/>
     </ItemGroup>
 
     <Target Name="GodotPublish" AfterTargets="Publish" Condition="'$(GodotPath)' != '' and Exists('$(GodotPath)') and '$(IsInnerGodotExport)' != 'true'" Inputs="@(GodotResourceFiles)" Outputs="$(ModsPath)$(MSBuildProjectName)/$(MSBuildProjectName).pck">
