@@ -40,15 +40,15 @@
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*" />
         <!-- Generates a .pck file when building if only using simple assets. May not work on all setups. Uncomment to test. -->
         <!-- <PackageReference Include="BSchneppe.StS2.PckPacker" Version="0.1.1" PrivateAssets="All" /> -->
-        <AdditionalFiles Include="FasterStolenCardReward/localization/**/*.json"/> <!-- Used by analyzer -->
+        <AdditionalFiles Include="FasterSpecialCardReward/localization/**/*.json"/> <!-- Used by analyzer -->
     </ItemGroup>
 
     <ItemGroup>
-        <Compile Remove="FasterStolenCardReward/**" />
+        <Compile Remove="FasterSpecialCardReward/**" />
         <Compile Remove="materials/**" />
         <Compile Remove="shaders/**" />
         <Compile Remove="images/**" />
-        <EmbeddedResource Remove="FasterStolenCardReward/**" />
+        <EmbeddedResource Remove="FasterSpecialCardReward/**" />
         <EmbeddedResource Remove="materials/**" />
         <EmbeddedResource Remove="shaders/**" />
         <EmbeddedResource Remove="images/**" />
@@ -57,9 +57,9 @@
     <ItemGroup>
         <None Condition="Exists('Directory.Build.props')" Include="Directory.Build.props"/>
         <None Include=".gitignore" />
-        <None Include="FasterStolenCardReward.json" />
+        <None Include="FasterSpecialCardReward.json" />
         <None Include="project.godot"/>
-        <None Include="FasterStolenCardReward/**" />
+        <None Include="FasterSpecialCardReward/**" />
     </ItemGroup>
     
     <Target Name="CheckDependencyPaths" >

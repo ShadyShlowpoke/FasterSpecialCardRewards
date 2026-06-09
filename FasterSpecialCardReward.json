@@ -1,0 +1,11 @@
+{
+  "id": "FasterSpecialCardReward",
+  "name": "FasterSpecialCardReward",
+  "author": "Shlowpoke",
+  "description": "Makes special card reward animations play immediately instead of after a 2 second delay. Affects the Thieving Hopper fight and The Lantern Key event.",
+  "version": "v1.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

@@ -5,7 +5,7 @@ using System.Reflection.Emit;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Rewards;
 
-namespace FasterStolenCardReward.FasterStolenCardRewardCode;
+namespace FasterSpecialCardReward.FasterSpecialCardRewardCode;
 
 public class SpecialCardRewardPatch
 {
@@ -36,8 +36,8 @@ public class SpecialCardRewardPatch
     {
         foreach (var instruction in instructions)
         {
-            // PreviewCardPileAdd is called with time = 2f; replace that constant with 0f
-            if (instruction.opcode == OpCodes.Ldc_R4 && instruction.operand is float f && f == 2f)
+            // PreviewCardPileAdd is called with a float delay; replace any float constant with 0f
+            if (instruction.opcode == OpCodes.Ldc_R4)
                 yield return new CodeInstruction(OpCodes.Ldc_R4, 0f);
             else
                 yield return instruction;

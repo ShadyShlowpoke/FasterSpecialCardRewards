@@ -1,8 +1,8 @@
-# Faster Stolen Card Reward
+# Faster Special Card Reward
 
 Mod for Slay the Spire II.
 
-Makes the Thieving Hopper's card return animation play immediately instead of after a 2 second delay.
+Makes special card reward animations play immediately instead of after a delayed wait. Affects the Thieving Hopper fight and The Lantern Key event.
 
 ## Build & Install
 
@@ -23,9 +23,9 @@ dotnet build
 ```
 This will:
 1. Compile the C# project
-2. Auto-copy the `.dll` and `FasterStolenCardReward.json` manifest to:
+2. Auto-copy the `.dll` and `FasterSpecialCardReward.json` manifest to:
    ```
-   C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\mods\FasterStolenCardReward\
+   C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\mods\FasterSpecialCardReward\
    ```
 
 **IMPORTANT — Never build from within Godot:**
@@ -42,8 +42,8 @@ Opening `project.godot` in the Godot editor is fine for scene editing, but build
 
 1. Build the solution (`dotnet build`)
 2. Launch Slay the Spire 2
-3. Enable FasterStolenCardReward mod in settings (running any active mods creates a separate save file)
-4. Fight the Thieving Hopper (use console command to do it quickly), win and click the stolen card reward. It should immediately animate back into the deck instead of waiting on screen for 2 seconds.
+3. Enable FasterSpecialCardReward mod in settings (running any active mods creates a separate save file)
+4. Fight the Thieving Hopper (use console command to do it quickly), win and click the stolen card reward. It should immediately animate back into the deck instead of waiting. Also testable via The Lantern Key event — choose to keep the key, then win the fight.
 
 ## Viewing Logs
 
